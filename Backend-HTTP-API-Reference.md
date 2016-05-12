@@ -3,9 +3,8 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
 
 | Method | EndPoint | Parameter | Parameter Type | Usage      | Returns |
 |--------|----------|------------| ------------|-------|      |
+|GET     |  /camera | Get info about the camera's | | | Returns camera info. | 
 
-|GET     | /camera/{id}/focus?[autoIrisOn={boolean}]&[position={double}] | Set autoiris on/off or set a specified iris location | Success |
-|GET     | /camera/{id}/move?moveType={absoulte\|relative}&pan={double}&tilt={double}&panSpeed={double}&tiltSpeed{double} | Set autoiris on/off or set a specified iris location | Success |
 
 * Between {} is a variable of specified type 
 * Between [] is optional
