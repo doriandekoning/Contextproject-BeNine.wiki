@@ -2,7 +2,7 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
 
 
 | Method | EndPoint | Parameter | Parameter Type | Usage      | Returns |
-|--------|----------|------------| ------------|-------|-------|
+|--------|-------|------------| -------|-----------|-------|
 |GET     |  /camera | Get info about the camera's | | | Returns camera info. | 
 |GET     | /camera/{id}/ | | | Get info about the camera specfied by the id | Return camera info for camera with the given id |
 |GET     | /camera/{id}/focus | [autoFocusOn] | {boolean}] | Set autofocus on/off or set a specified focus location | Success |
