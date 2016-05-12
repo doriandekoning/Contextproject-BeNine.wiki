@@ -14,7 +14,7 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
 |    |                    | double panSpeed    | Speed to pan with | |
 |    |                    | double tiltSpeed   | Speed to tilt with | |
 |GET | /camera/{id}/preset|                    |                    | Presets associated with the given camera|
-* Between {} is a variable of specified type 
+* Between {} is a variable
 * * indicates the parameter is optional
 
 # Examples
