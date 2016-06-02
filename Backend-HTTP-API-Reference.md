@@ -17,7 +17,9 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
 |    |                    | double tiltSpeed   | Speed to tilt with | |
 |GET | /camera/{id}/zoom|  | {absolute\|relative} moveType | move to a relative or absolute location | [Succes]                 
 |GET | /camera/{id}/preset|                    |                    | Presets associated with the given camera|
-|GET | /camera/{id}/mjpeg|                    |                    | MJPEG image stream associated with the given camera|
+|GET | /camera/{id}/mjpeg| int width*           | Width to resize to                    | MJPEG image stream associated with the given camera|
+|    |                   | int height*          | Height to resize to                   | |
+
 
 * Between {} is a variable
 * * indicates the parameter is optional
