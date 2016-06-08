@@ -35,6 +35,7 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
 
 ### Camera info <a name="allCamInfo"></a>
      {"cameras":["{\"id\":0, \"pan"\":10.4, \"tilt\":-3.4,    \\"streamlink\":\"tuincam.bt.tudelft.nl\\\/mjpg\\\/video.mjpg\"}", "   {\"id\":1,\"streamlink\":\"tuincam.bt.tudelft.nl\\\/mjpg\\\/video.mjpg\"}"]}
+
 ### Preset Queue info <a name="allPresetQueueInfo"></a>
    {"presetqueues": [{"id":1, "name":"Test Queue", "queue": [2, 3, 5]}, {"id":2, "name":"Test Queue 2", "queue": [8, 1, 7]}]}
 
