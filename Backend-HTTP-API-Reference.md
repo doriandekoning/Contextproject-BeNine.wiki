@@ -10,15 +10,14 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
 |GET | /camera/{id}/iris | boolean autoIrisOn | Set autoiris on/off | [Succes](#succes) |
 |    |                    | double position    | Set a specified iris location |   |
 |    | | int speed* | Change the iris in with certain speed (only when position parameter is not defined)|  |
-|GET | /camera/{id}/move  | {absolute\|relative} moveType | move to a relative or absolute location | [Succes](#succes)  | 
-|    |                    | double pan         |"{\"succes\":\"false\"}"; Pan location to move to | | 
+|GET | /camera/{id}/move  | {absolute \|relative} moveType | move to a relative or absolute location | [Succes](#succes)  | 
+|    |                    | double pan         | Pan location to move to | | 
 |    |                    | double tilt        | Tilt location to move to | |
 |    |                    | double panSpeed    | Speed to pan with | |
 |    |                    | double tiltSpeed   | Speed to tilt with | |
-|GET | /camera/{id}/zoom|  | {absolute\|relative} moveType | move to a relative or absolute location | [Succes]                 
-|GET | /camera/{id}/preset|                    |                    | Presets associated with the given camera|
-|GET | /camera/{id}/mjpeg| int width*           | Width to resize to                    | MJPEG image stream associated with the given camera|
-|    |                   | int height*          | Height to resize to                   | |
+|GET | /camera/{id}/zoom | {absolute \|relative} moveType | move to a relative or absolute location | [Succes](#succes)                 
+|GET | /camera/{id}/mjpeg| int width*           | MJPEG image stream associated with the given camera  | |
+|    |                   | int height*          |                  | |
 |GET | /presets|String tag* |Get all presets with the specified tag|[Info about all presets](#allPresetsInfo)|
 |GET | /presets/createpreset|int camera |Create a preset for the specified camera with the tags|[Succes](#succes)|
 |    |               |string tags | | |
@@ -31,11 +30,10 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
 |    |               |int presetid | | |
 |    |               |string tags | | |
 |GET | /presetqueues | | Retrieve all preset queues | [Info about preset Queues](#allPresetQueueInfo) |
-|GET | /presetqueues/{id}/edit|string name |Set the name of this queue |[Succes](#succes)|
-|GET | /presetqueues/{id}/delete| |Delete this queue |[Succes](#succes)|
+|GET | /presetqueues/{id}/ edit|string name |Set the name of this queue |[Succes](#succes)|
+|GET | /presetqueues/{id}/ delete| |Delete this queue |[Succes](#succes)|
 |GET | /presetqueues/create|String name |Create a new queue with the specified name |[Succes](#succes)|
 |GET | /presetqueues/{id}/ addpreset |int position int presetid |Adds the preset at the specified position in the queue, if there's already a preset at this place this preset is moved to the right. |[Succes](#succes)|
-
 |GET | /presetqueues/{id}/ deletepreset|int position |Deletes the preset at the specified position |[Succes](#succes)|
 * Between {} is a variable
 * * indicates the parameter is optional
