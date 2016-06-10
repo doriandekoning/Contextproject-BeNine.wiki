@@ -19,7 +19,7 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
 |GET | /camera/{id}/preset|                    |                    | Presets associated with the given camera|
 |GET | /camera/{id}/mjpeg| int width*           | Width to resize to                    | MJPEG image stream associated with the given camera|
 |    |                   | int height*          | Height to resize to                   | |
-|GET | /presets|String tag* |Get all presets with the specified tag|[Succes](#succes)|
+|GET | /presets|String tag* |Get all presets with the specified tag|[Info about all cameras](#allPresetsInfo)|
 |GET | /presets/createpreset|int camera |Create a preset for the specified camera with the tags|[Succes](#succes)|
 |    |               |string tags | | |
 |GET | /presets/recallpreset|int presetid |Recall preset with presetid|[Succes](#succes)|
@@ -44,6 +44,10 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
 
 ### Camera info <a name="allCamInfo"></a>
      {"cameras":[{"id":1, "move":true, "zoom":true, "focus":true, "iris":true, "autofocus":true, "autoiris":false, "inuse":true, }, {"id":2, "inuse":false}, {"id":3, "move":true, "zoom":true, "focus":true, "iris":true, "autofocus":false, "autoiris":false, "inuse":true}]}
+
+### Presets info <a name="allPresetsInfo"></a>
+   {"presets": [{"image":"\/static\/presets\/2_1.jpg", "cameraid":2, "name":"test", "id":1, "tags": ["test", "test2"]},    {"image": "\/static\/presets\/2_2.jpg", "cameraid":2, "name":"test3", "id":2, "tags": ["hallo","test"]},{"image": "\/static\/presets\/1_3.jpg", "cameraid":1, "name":"Tuin Overview", "id":3, "tags": ["Tuin"]}], "tags":["hallo","Tuin","test", "test2"]}
+
 
 ### Preset Queue info <a name="allPresetQueueInfo"></a>
    {"presetqueues": [{"id":1, "name":"Test Queue", "queue": [2, 3, 5]}, {"id":2, "name":"Test Queue 2", "queue": [8, 1, 7]}]}
