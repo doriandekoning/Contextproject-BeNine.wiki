@@ -19,7 +19,7 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
 |GET | /camera/{id}/preset|                    |                    | Presets associated with the given camera|
 |GET | /camera/{id}/mjpeg| int width*           | Width to resize to                    | MJPEG image stream associated with the given camera|
 |    |                   | int height*          | Height to resize to                   | |
-|GET | /presets|String tag* |Get all presets with the specified tag|[Info about all cameras](#allPresetsInfo)|
+|GET | /presets|String tag* |Get all presets with the specified tag|[Info about all presets](#allPresetsInfo)|
 |GET | /presets/createpreset|int camera |Create a preset for the specified camera with the tags|[Succes](#succes)|
 |    |               |string tags | | |
 |GET | /presets/recallpreset|int presetid |Recall preset with presetid|[Succes](#succes)|
@@ -53,4 +53,4 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
    {"presetqueues": [{"id":1, "name":"Test Queue", "queue": [2, 3, 5]}, {"id":2, "name":"Test Queue 2", "queue": [8, 1, 7]}]}
 
 ### Succes<a name="succes"></a>
-     "{\"succes\":\"false\"}"
+     {"succes":"false"}
