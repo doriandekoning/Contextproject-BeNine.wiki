@@ -34,9 +34,10 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
 |GET | /presetqueues/{id}/edit|string name |Set the name of this queue |[Succes](#succes)|
 |GET | /presetqueues/{id}/delete| |Delete this queue |[Succes](#succes)|
 |GET | /presetqueues/create|String name |Create a new queue with the specified name |[Succes](#succes)|
-|GET | /presetqueues/{id}/addpreset|int position |Adds the preset at the specified position in the queue, if there's already a preset at this place this preset is moved to the right. |[Succes](#succes)|
-|    |                             |int presetid| | |
-|GET | /presetqueues/{id}/deletepreset|int position |Deletes the preset at the specified position |[Succes](#succes)|
+|GET | /presetqueues/{id}|int position |Adds the preset at the specified position in the queue, if there's already a preset at this place this preset is moved to the right. |[Succes](#succes)|
+|    |    /addpreset         |int presetid| | |
+|GET | /presetqueues/{id}|int position |Deletes the preset at the specified position |[Succes](#succes)|
+|    |    /deletepreset       || | |
 * Between {} is a variable
 * * indicates the parameter is optional
 
