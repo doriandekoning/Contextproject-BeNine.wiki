@@ -33,7 +33,7 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
 |GET | /presetqueues | | Retrieve all preset queues | [Info about preset Queues](#allPresetQueueInfo) |
 |GET | /presetqueues/{id}/edit|string name |Set the name of this queue |[Succes](#succes)|
 |GET | /presetqueues/{id}/delete| |Delete this queue |[Succes](#succes)|
-|GET | /presetqueues/{id}/create|String name |Create a new queue with the specified name |[Succes](#succes)|
+|GET | /presetqueues/create|String name |Create a new queue with the specified name |[Succes](#succes)|
 |GET | /presetqueues/{id}/addpreset|int position |Adds the preset at the specified position in the queue, if there's already a preset at this place this preset is moved to the right. |[Succes](#succes)|
 |    |                             |int presetid| | |
 |GET | /presetqueues/{id}/deletepreset|int position |Deletes the preset at the specified position |[Succes](#succes)|
@@ -43,7 +43,7 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
 # Examples
 
 ### Camera info <a name="allCamInfo"></a>
-     {"cameras":["{\"id\":0, \"pan"\":10.4, \"tilt\":-3.4,    \\"streamlink\":\"tuincam.bt.tudelft.nl\\\/mjpg\\\/video.mjpg\"}", "   {\"id\":1,\"streamlink\":\"tuincam.bt.tudelft.nl\\\/mjpg\\\/video.mjpg\"}"]}
+     {"cameras":[{"id":1, "move":true, "zoom":true, "focus":true, "iris":true, "autofocus":true, "autoiris":false, "inuse":true, }, {"id":2, "inuse":false}, {"id":3, "move":true, "zoom":true, "focus":true, "iris":true, "autofocus":false, "autoiris":false, "inuse":true}]}
 
 ### Preset Queue info <a name="allPresetQueueInfo"></a>
    {"presetqueues": [{"id":1, "name":"Test Queue", "queue": [2, 3, 5]}, {"id":2, "name":"Test Queue 2", "queue": [8, 1, 7]}]}
