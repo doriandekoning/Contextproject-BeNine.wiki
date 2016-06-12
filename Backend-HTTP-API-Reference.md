@@ -29,6 +29,7 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
 |    |               |bool    overwritetag | | |
 |    |               |int presetid | | |
 |    |               |string tags | | |
+|GET | /presets/deletepreset|int id |Remove the preset with this id|[Succes](#succes)|
 |GET | /presetqueues | | Retrieve all preset queues | [Info about preset Queues](#allPresetQueueInfo) |
 |GET | /presetqueues/{id}/ edit|string name |Set the name of this queue |[Succes](#succes)|
 |GET | /presetqueues/{id}/ delete| |Delete this queue |[Succes](#succes)|
