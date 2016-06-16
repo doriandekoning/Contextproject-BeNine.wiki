@@ -36,7 +36,7 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
 |GET | /presetqueues/create|String name |Create a new queue with the specified name |[Succes](#succes)|
 |GET | /presetqueues/{id}/ addpreset |int position int presetid |Adds the preset at the specified position in the queue, if there's already a preset at this place this preset is moved to the right. |[Succes](#succes)|
 |GET | /presetqueues/{id}/ deletepreset|int position |Deletes the preset at the specified position |[Succes](#succes)|
-|GET | /presets/autocreatepresets|int camera|[Automatically create presets|JSON representation of the ids of the created presets](#idsPresets)|
+|GET | /presets/autocreatepresets|int camera|Automatically create presets|[JSON representation of the ids of the created presets](#idsPresets)|
 * Between {} is a variable
 * * indicates the parameter is optional
 
