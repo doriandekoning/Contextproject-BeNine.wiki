@@ -30,13 +30,16 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
 |    |               |int presetid | | |
 |    |               |string tags | | |
 |GET | /presets/deletepreset|int id |Remove the preset with this id|[Succes](#succes)|
+|GET | /presets/autocreatepresets|int camera|Automatically create presets|[JSON representation of the ids of the created presets](#idsPresets)|
+|GET | /presets/autocreatesubviews||Get the subviews|[Subviews for auto creating presets](#subviews)|
+|GET | /presets/autocreatepresetsstatus|int camera|Get the status of the auto preset creation|[The status of auto preset creation](#autostatus)|
 |GET | /presetqueues | | Retrieve all preset queues | [Info about preset Queues](#allPresetQueueInfo) |
 |GET | /presetqueues/{id}/ edit|string name |Set the name of this queue |[Succes](#succes)|
 |GET | /presetqueues/{id}/ delete| |Delete this queue |[Succes](#succes)|
 |GET | /presetqueues/create|String name |Create a new queue with the specified name |[Succes](#succes)|
 |GET | /presetqueues/{id}/ addpreset |int position int presetid |Adds the preset at the specified position in the queue, if there's already a preset at this place this preset is moved to the right. |[Succes](#succes)|
 |GET | /presetqueues/{id}/ deletepreset|int position |Deletes the preset at the specified position |[Succes](#succes)|
-|GET | /presets/autocreatepresets|int camera|Automatically create presets|[JSON representation of the ids of the created presets](#idsPresets)|
+
 * Between {} is a variable
 * * indicates the parameter is optional
 
@@ -48,6 +51,14 @@ A more specific endpoint is used. So for example if a /hello and a /hello/world/
 ### Presets info <a name="allPresetsInfo"></a>
    {"presets": [{"image":"\/static\/presets\/2_1.jpg", "cameraid":2, "name":"test", "id":1, "tags": ["test", "test2"]},    {"image": "\/static\/presets\/2_2.jpg", "cameraid":2, "name":"test3", "id":2, "tags": ["hallo","test"]},{"image": "\/static\/presets\/1_3.jpg", "cameraid":1, "name":"Tuin Overview", "id":3, "tags": ["Tuin"]}], "tags":["hallo","Tuin","test", "test2"]}
 
+### Auto created preset ids <a name="idsPresets"></a>
+   {"presetIDs": [10, 11, 12, 13, 14, 15]}
+
+### Subviews for auto preset creation <a name="subviews"></a>
+   {"SubViews": [{"topLeft": {"x": 5, "y": 15}, "bottomRight": {"x": 10, "y": 2}}, {"topLeft": {"x": 5, "y": 70}, "bottomRight": {"x": 10, "y": 25}}, {"topLeft": {"x": 10, "y": 60}, "bottomRight": {"x": 5, "y": 2}}]}
+
+### Auto preset creation status <a name="autostatus"></a>
+   {"amount_created": 5, "amount_total": 50}
 
 ### Preset Queue info <a name="allPresetQueueInfo"></a>
    {"presetqueues": [{"id":1, "name":"Test Queue", "queue": [2, 3, 5]}, {"id":2, "name":"Test Queue 2", "queue": [8, 1, 7]}]}
